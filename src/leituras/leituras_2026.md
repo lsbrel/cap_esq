@@ -15,3 +15,4 @@
 13. Fantasmas de minha vida, Mark Fisher
 14. Totem e Tabu, Sigmund Freud
 15. Perfume e Personalidade, Orpheu Bittencourt
+16. Inibição, Sintoma e Medo, Sigmund Freud
