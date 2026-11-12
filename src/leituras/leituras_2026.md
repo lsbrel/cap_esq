@@ -17,3 +17,4 @@
 15. Perfume e Personalidade, Orpheu Bittencourt
 16. Inibição, Sintoma e Medo, Sigmund Freud
 17. Farda Fardão Camisola de Dormir, Jorge Amado
+18. A Arte na Era da Reprodutibilidade Técnica, Walter Benjamin
