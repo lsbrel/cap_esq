@@ -18,3 +18,4 @@
 16. Inibição, Sintoma e Medo, Sigmund Freud
 17. Farda Fardão Camisola de Dormir, Jorge Amado
 18. A Arte na Era da Reprodutibilidade Técnica, Walter Benjamin
+19. A Crise da Narração, Byung Chul Han
