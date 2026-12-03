@@ -27,7 +27,11 @@ Sistema Binário
 **Hardware**
 [[src/estudos/hardware|Hardware]]
 
+**Software**
+[[src/estudos/software|Software]]
 
+**Componentes de fluxo de dados**
+[[src/estudos/fluxo|Fluxo  de dados]]
 
-
-
+**Barramentos**
+[[src/estudos/barramentos|Barramentos]]
