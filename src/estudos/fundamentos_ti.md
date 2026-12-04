@@ -5,6 +5,3 @@ Link: https://www.ninjaone.com/pt-br/blog/conceitos-basicos-da-tecnologia-da-inf
 
 **Operações de TI**
 [[ops_ti]]
-
-**Organização de Computadores**
-[[org_computer]]
