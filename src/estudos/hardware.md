@@ -33,3 +33,4 @@ A hierarquia das memórias, quanto mais rápido e menor ela está mais alta na h
 Memória Cache,  é a memoria utilizada para guardar dados que tem muitos acessos, ou seja para acelerar o processo de recuperar estes dados. Sendo assim, podemos perceber que é uma memoria de custo mais elevado para ser implementada no hardware.
 
 **Dispositivos de entrada e Saída**
+
