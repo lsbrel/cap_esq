@@ -8,7 +8,7 @@ Resumindo, o ITSM, gerenciamento de serviços de TI é a forma como times contro
 **ITIL**
 
 ITIL é a abordagem mais aceita para ITSM, sendo que o primeiro são praticas que em ultima instancia buscam alinhar as operações de tecnologia da informação com as áreas de negocios da empresa.
-[[src/estudos/itil]]
+[Itil](src/estudos/itil)
 
 **Devops**
-[[src/estudos/devops]]
+[Devops](src/estudos/devops)
