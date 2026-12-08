@@ -1,4 +1,8 @@
+Descrição Edital: sistemas operacionais Windows e Linux, instalação, configuração, atualização, gerenciamento de aplicativos, drivers e licenças de software.
 
+---
+
+**Software**
 Software é o termo dado para as partes lógicas do computador, ou seja, em contraposição ao termo hardware que se refere as partes "duras", dispositivo físicos relacionados ao computador.
 Os software tem como primal objetivo, transformar as capacidades físicas do hardware, de processamento e armazenamento em "coisas" úteis ao usuário final. Assim, temos Softwares especializados em dados setores, ou funções, como software de edição de vídeo, software de reprodução de vídeos e etc.
 

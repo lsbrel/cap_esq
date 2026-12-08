@@ -1,25 +1,9 @@
-**[Fundamentos de Tecnologia da Informação](./fundamentos_ti.md)**
-
-Descrição Edital: conceitos, componentes e organização de sistemas computacionais
-
-**[Hardware](./hardware.md)**
-
-Descrição Edital: arquitetura de computadores, processadores, memórias, dispositivos de armazenamento, periféricos, instalação, configuração, diagnóstico e manutenção preventiva e corretiva
-
-**[Software](./software.md)**
-
-Descrição Edital: sistemas operacionais Windows e Linux, instalação, configuração, atualização, gerenciamento de aplicativos, drivers e licenças de software.
-
-**[Redes de Computadores](./redes.md)**
-
-
-**[Administração de sistemas e redes](./administracao_redes.md)**
-
-Descrição Edital: gerenciamento de usuários, grupos, permissões, autenticação, controle de acesso, compartilhamento de recursos, serviços de rede e suporte local e remoto.
-
-**[Segurança da Informação](./sec.md)**
-
-Descrição Edital: confidencialidade, integridade, disponibilidade, gestão de riscos, políticas de segurança, controle de acesso, firewall, antivírus, proteção contra malware, vulnerabilidades, prevenção e resposta a incidentes
+- [ ] **[Fundamentos de Tecnologia da Informação](./fundamentos_ti.md)**
+- [ ] **[Hardware](./hardware.md)**
+- [ ] **[Software](./software.md)**
+- [ ] **[Redes de Computadores](./redes.md)**
+- [ ] **[Administração de sistemas e redes](./adm_redes.md)**
+- [ ] **[Segurança da Informação](./sec.md)**
 
 **[Backup e recuperação de dados](./backup.md)**
 

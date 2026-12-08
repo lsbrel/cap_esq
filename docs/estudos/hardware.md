@@ -1,4 +1,9 @@
 
+Descrição Edital: arquitetura de computadores, processadores, memórias, dispositivos de armazenamento, periféricos, instalação, configuração, diagnóstico e manutenção preventiva e corretiva
+
+---
+
+**Hardware**
 O hardware são todas as partes físicas de um computador ou de dispositivos de tecnologia de informação.
 
 **Processador**
