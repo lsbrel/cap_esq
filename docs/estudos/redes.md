@@ -9,6 +9,11 @@ Descrição Edital: arquiteturas, topologias, protocolos, TCP/IP, endereçamento
 - https://infob.com.br/diferencas-entre-um-switch-e-um-roteador/
 - https://www.opservices.com.br/vlan/
 - https://simuladosbrasil.com.br/artigos/ccna-vlan-porta-access-e-trunk-diferencas-com-exemplos
+- https://www.edca.com.br/blog/modelo-osi
+- https://a3aengenharia.com.br/conteudo/artigos-tecnicos/protocolos-de-rede/
+- https://www.edca.com.br/blog/modelo-osi
+- https://tecnoblog.net/responde/o-que-e-tcp-ip/
+- https://a3aengenharia.com.br/conteudo/guias-tecnicos/guia-completo-sobre-cabeamento-estruturado/
 
 ---
 **Arquitetura de redes**
@@ -73,4 +78,17 @@ São portas que aceitam mais de uma vlan transitar por meio de suas conexões/po
 **VLAN Access**
 Portas que são utilizadas para conectar, geralmente dispositivos finais dentro da rede, como no caso de, computadores, câmeras e impressoras.
 
+**Protocolos**
+São definições de formas e padrões de como a comunicação entre sistemas deve ser feita, com quais nomes, tipos, organização e quantidade de bits deve ser feita. Cada protocolo pertence a uma camada dentro do modelo de  camadas OSI. Alguns exemplos de protocolos, são: TCP, UDP, HTTP, Ethernet e IP.
 
+**Modelo OSI**
+O modelo OSI é um padrão estabelecido na ciência da computação sobre uma forma de dividir em camadas, os conjuntos de protocol utilizados.
+O modelo OSI se divide em 7 camadas, elas são:  Física, Enlace de Dados, Rede, Transporte, Sessão, Apresentação e Aplicação.
+
+![[Pasted image 20261209142342.png]]
+
+
+**Modelo TCP/IP**
+Essa arquitetura também divide a internet de forma conceitual em camadas, porém diferentemente da OSI, aqui temos somente 4 camadas, são elas: Enlace, Rede, Transporte e Aplicação.
+
+![[Pasted image 20261209142732.png]]
