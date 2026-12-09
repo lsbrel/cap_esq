@@ -19,7 +19,18 @@ Em ambientes corporativos, industriais e críticos, a arquitetura de redes não 
 **O que são Redes?**
 Redes são sistemas compostos por multiplos dispositivos tecnologicos interconectados. Podendo tanto ser de escala pequena, como em uma casa ou escritorio, bem como em escala global, como no caso da Internet.
 
-Quando nos referimos a a arquitetura de redes, é a forma como estes dispositivos estarão distribuidos entre si, para que a intercomunicação deles ocorra. Isso permite que tanto a comunicação seja feita de forma "rápida" bem como escalável para que a rede possa crescer em número de dispositivos. As redes de computadores podem ser "sepradas" por abrangencia e topologia.
+Quando nos referimos a a arquitetura de redes, é a forma como estes dispositivos estarão distribuidos entre si, para que a intercomunicação deles ocorra. Isso permite que tanto a comunicação seja feita de forma "rápida" bem como escalável para que a rede possa crescer em número de dispositivos. As redes de computadores podem ser "separadas" por abrangencia e topologia.
+
+**Computação Centralizada**
+Como o nome indica é um forma de realizar computações, onde um servidor central, ou ponto acesso central, dependendo da motivação concentre todo o processamento e toda a execução de um determinado trabalho computacional.
+
+**Serviço de Terminal**
+São formas de "computação em nuvem-local",  onde os terminais de ponta como computadores, acessa de forma remota os serviços de um computador central ou melhor, mandam os comandos por meio de dispositivos de Entrada e Saída para que sejam processados no servidor que fornece esse serviço, em muitos casos até mesmo as interfaces são enviadas para os terminais pelo servidor, de modo que a "velocidade" da execução depende também da latência da rede. Uma das vantagens desse modo de computação é tirar a complexidade e a necessidade de cópias completas de alguns softwares.
+
+**Computação Distribuída**
+Esse modelo de computação divide a rede em nós, de forma que possam atuar independentemente, em alguns momentos coordenados, dependendo dos modelos, e em alguns momentos de forma totalmente autonoma onde cada nós tem sua forma de fazer algo e em conjunto conseguem realizar as operações.
+
+Muito utilizado na arquitetura de microserviços, torrents e computação em núvem, a escalabilidade consegue ser um dos pontos chaves, se diferenciando dos modelos "centralizados", devido ao fato de que aqui, se escala horizontalmente enquanto os modelos anteriores tendem a escalar verticalmente, apresentando mais dificuldade de escalar horizontalmente.
 
 **LAN**
 Lans são redes que de "baixo alcance", podemos usar este termo impreciso, porém se partirmos para algo mais preciso, as lans são redes pequenas que visam conectar dispositivos, compudatores e servidores de um mesmo local, como um escritorio. As lans por sua vez geralmente tem somente 1 [[#^c86bbd|Roteador]].  Não necessariamente um roteador, mas quando se usam mais de um roteador, já podemos visualizar redes maiores, redes que por sua vez tem nomes mais precisos como as [[#^03d2a8|MAN]] e as [[#^a3bffb|WAN]].
@@ -57,5 +68,9 @@ Protocol IEEE 802.1Q é o protocol que define como se comportam o tráfego de da
 O conceito de Tagged definido no protocolo IEEE802.1Q define que a tag de 4 bytes que define a porta ( vlanID ) só é trafegado nas portasl trunk. Enquanto o conceito de Untagged, ou seja, sem os bytes de ID, é usado nas portas de Acess
 
 **VLAN Trunk**
+São portas que aceitam mais de uma vlan transitar por meio de suas conexões/potas, sendo usadas para interligação entre switches de modo geral;
 
 **VLAN Access**
+Portas que são utilizadas para conectar, geralmente dispositivos finais dentro da rede, como no caso de, computadores, câmeras e impressoras.
+
+
