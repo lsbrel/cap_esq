@@ -92,3 +92,43 @@ O modelo OSI se divide em 7 camadas, elas são:  Física, Enlace de Dados, Rede,
 Essa arquitetura também divide a internet de forma conceitual em camadas, porém diferentemente da OSI, aqui temos somente 4 camadas, são elas: Enlace, Rede, Transporte e Aplicação.
 
 ![[Pasted image 20261209142732.png]]
+
+**HTTP**
+Protocolo tido como o padrão da internet, visto como modelo ideal para troca de mensagens dentro de uma arquitetura de cliente-servidor. Criado por Tim Bernes-Lee durante seu tempo trabalhando no CERN.
+
+O HTTP possui 3 versões, sendo que cada uma delas apresenta melhorias nas primeiras implementações do protocolo, porém todas ainda seguem a formula de cliente e servidor.
+
+O protocolo é usado e escrito para ser lido em texto puro, ou seja, sem criptografia sobre os dados. Para que o seja feito uma camada de segurança é necessário adicionar o SSL/TLS sobre o HTTP, transformando o protocolo no mais comumente usada na internet, HTTPS.
+
+**FTP**
+Protocolo de tranferencia de arquivos, usando para transferir arquivos, Suas portas base são a 21 para autenticação e 20 para a efetiva troca de arquivos.
+
+Tal qual o HTTP, tem suas versões seguras, sendo ela o FTPS e o SFTP. Ambos tem diferenças bem grandes, o FTPS é um FTP com camada de segurançã, sobre TCP/IP, enquanto o SFTP roda sobre SSH.
+
+Apesar do nome SFTP, este protocol é algo totalmente distinto do FTP, visto que ele foi construido inteiramente sobre o SSH, tanto que nem utiliza as mesmas portas que o protocol FTP usa, que em sua maioria são as portas 21 e 20. O FTPS por sua vez de fato é o protocol FTP com a camada TLS sobre ele.
+
+**SSH**
+Forma segura de acessar servidores remotos e trocar informações entre servidores. Tal qual no HTTP ele é construido sobre TCP/IP e além dessa similaridade, temos também uma similaridade com o HTTPS, usando um handshake por meio de chaves assimetricas. E após isso a definição de uma chave simétrica para criptografar a sessão.
+
+**DNS**
+É o protocolo que define os moldes de como traduzir dominios, como por exemplo: lskr.com.br em um endereço de IP para que seja enviado as informações para o mesmo. Existe também o DNS Reverso que o nome é auto-explicativo, e transforma um IP em DNS.  Os servidores de DNS são divididos em 4 categorias: Servidor Resolvedor recursivo, Servidor Raiz, Servidor TLD e Servidor Autoritativo
+
+O processo de recuperar um IP por meio do dns, é feito da seguinte forma: 
+1.Usuario digita o nome do site em algum cliente;
+2.O cliente envia a solicitação de ao servidor de DNS recursivo;
+3.A solicitação é recebida por um Servidor de DNS recursivo;
+4.Caso o servidor tenha o ip correspondente ele responde;
+5.Caso não tenha ele envia, para outros servidores de DNS, nesta ordem: Servidor Raiz, Servidor TLD e por fim Servidor autoritativo.
+
+**DHCP**
+Este protocolo é que distribui endereços IP de forma dinamica dentro de uma Rede/Sub-rede. De forma que permita que os dispositivos conectados, conversem tanto na internet como entre si.
+
+Os passo de conexão do servidor DHCP acontecem com o acronimo DORA: Discovery, Offer, Request e Acknowledge. 
+
+De forma bem simplificada, quando um novo cliente entra na rede, ele envia uma mensagem de descoberta para todos os dispositivos presentes na rede. O servidor DHCP ao receber essa mensagem, responde com uma oferta de endereço de IP. O Cliente recebe a oferta e envia uma requisição de confirmação que aceita a oferta e por fim o Servidor DHCP responde com uma resposta  de confirmação.
+
+Outra funcionalidade muito importante do DHCP é o lease de IP que libera em determinados tempos o endereço de IP que algum dispositivo está usando. Pois caso o dispositivo tenha saido da rede não fica reservado permanentemente.
+
+**POP3 e IMAP**
+
+
