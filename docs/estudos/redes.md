@@ -130,5 +130,14 @@ De forma bem simplificada, quando um novo cliente entra na rede, ele envia uma m
 Outra funcionalidade muito importante do DHCP é o lease de IP que libera em determinados tempos o endereço de IP que algum dispositivo está usando. Pois caso o dispositivo tenha saido da rede não fica reservado permanentemente.
 
 **POP3 e IMAP**
+Ambos são serviços utilizados para leitura de emails. O  POP3 é mais simples e foi feito em uma epoca onde as pessoas acessavam seus emails por meio de um unico cliente. O IMAP vem na era moderna, onde os emaisl são acessados de forma "concorrente" em varios dispositivos e devido a isso precisam ser sincronizados, o que acarreta obviamente ao POP3 uma menor latencia.
 
+O POP3 atua de forma que quando voce abre seu servidor de emails, ele baixa todos os emails e apaga do servidor, de forma que é util somente quando usado por um dispositivo, apesar de que alguns serviços permitam que você armazene as informações de emails.
 
+IMAP ao contrario  somente lê as mensagens do servidor.
+
+Portas relevantes de email: 
+IMAP -> 143
+IMAP TLS -> 993
+POP3  ->110
+POP3 TLS -> 995 
