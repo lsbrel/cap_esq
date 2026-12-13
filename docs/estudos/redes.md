@@ -17,6 +17,8 @@ Descrição Edital: arquiteturas, topologias, protocolos, TCP/IP, endereçamento
 - https://a3aengenharia.com.br/conteudo/guias-tecnicos/guia-completo-sobre-arquitetura-de-redes/
 - https://a3aengenharia.com.br/conteudo/artigos-tecnicos/ospf-como-funciona-areas-lsas-custos-criterios-projeto/
 - https://a3aengenharia.com.br/conteudo/artigos-tecnicos/bgp-o-que-e-asn-peering-criterios-projeto/
+- https://esr.rnp.br/administracao-e-projeto-de-redes/protocolo-ospf-2/
+- https://a3aengenharia.com.br/conteudo/artigos-tecnicos/trafego-de-rede-fluxos-carga-broadcast-multicast-capacidade/
 
 ---
 **Arquitetura de redes**
@@ -88,13 +90,13 @@ São definições de formas e padrões de como a comunicação entre sistemas de
 O modelo OSI é um padrão estabelecido na ciência da computação sobre uma forma de dividir em camadas, os conjuntos de protocol utilizados.
 O modelo OSI se divide em 7 camadas, elas são:  Física, Enlace de Dados, Rede, Transporte, Sessão, Apresentação e Aplicação.
 
-![[Pasted image 20261209142342.png]]
+![[osi_protocolos.png]]
 
 
 **Modelo TCP/IP**
 Essa arquitetura também divide a internet de forma conceitual em camadas, porém diferentemente da OSI, aqui temos somente 4 camadas, são elas: Enlace, Rede, Transporte e Aplicação.
 
-![[Pasted image 20261209142732.png]]
+![[camdas.png]]
 
 **HTTP**
 Protocolo tido como o padrão da internet, visto como modelo ideal para troca de mensagens dentro de uma arquitetura de cliente-servidor. Criado por Tim Bernes-Lee durante seu tempo trabalhando no CERN.
@@ -152,5 +154,25 @@ POP3 TLS -> 995
 Rotreamento é a capacidade/forma que a um rede tem e consegue encaminhar os pactoes e realizar a comunicação entre os dispositivos de uma rede. O roteamento pode acontecer de forma estática, porém em cenário grandes ou com muitas mudanças, se torna inviavel. Assim sendo, algoritmos e protocolos projetados para dinamicamente realizar e/ou conhecer caminhos para roteamento e encaminhamento de pacotes, se tornam necessários, como exemplo, temos: OSPF e BGP.
 
 **OSPF**
+Protocolo baseado no algoritmo de dijkstra, onde o menor caminho é usado para calcular a distancia entre os pontos de interesse. A função deste protocolo é escolher o melhor caminho na rede para se trafegar os dados.
+
+Uma diferença interessante é que, os protocolos de roteamento que priorizam a quantidade de roteadores até o destino, são chamados de protocolos baseados em vetor de distancia, tem como exemplos: RIP, RIPv2 e EIGRP. Porém no caso do OSPF, o que é levado em consideração é a velocidade de entrega, ou seja, o tamanho de banda que existe entre os roteadores e um destino, assim sendo, chamados de Link State. Para tal o protocolo olha para todos os roteadores da sua rede, e escolhe o com tempo mais curto.
 
 **BGP**
+Protocol utilizado para gerenciar roteamento entre sistemas autonomos, porém entre sistemas autonomos, ou seja, fora de redes internas onde os AS, atuam.
+
+**Trafego, capadidade e desempenho**
+Trafego de rede é composto por mais de somente interação entre sistemas. Existem várias camadas e noções que compõem uma análise  de trafego. Como por exemplo, relação entre Vlans, Pacotes, protocolos e fluxos.
+
+Pacotes são a unidade básica que define um tráfego, fluxos são uma sequencia de pacotes unidirecional e sessão é um aglomerado de fluxos, representando assim, uma interação lógica entre sistemas.
+
+Nomenclatura que vale a pena ficar ligado, tráfego norte-sul são o modo de falar de comunicações que são externas a rede ou saem da rede interna, como por exemplo uma rede local conversando com algum serviço da internet. Tráfego leste-oeste acontece dentro dos limites da rede, por exemplo, abrir o painel de visualização de câmeras de segurança.
+
+**Unicast, Multicast e Broadcast**
+Unicast representa a comunicação predonimante na internet, onde um emissor se comunica com um destinatário especifico.
+
+Broadcast enviam quadros para todos os dispositivos de camada 2.
+
+Multicast permite que um unico emissor envie dados para varios receptores, sem que para isso, seja feita uma cópia de varias conexões unicast.
+
+**Monitoramento de Rede**

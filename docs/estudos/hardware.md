@@ -32,7 +32,7 @@ As memórias de um computador são dividias em algumas tipos, por exemplo, temos
 As memórias secundárias, de contraste as principais, guarda os dados após o desligamento do computador, dentre elas podemos citas a ROM e os HDs
 
 A hierarquia das memórias, quanto mais rápido e menor ela está mais alta na hierarquia.
-![[Pasted image 20261204105943.png]]
+![[memorias.png]]
 
 
 Memória Cache,  é a memoria utilizada para guardar dados que tem muitos acessos, ou seja para acelerar o processo de recuperar estes dados. Sendo assim, podemos perceber que é uma memoria de custo mais elevado para ser implementada no hardware.
