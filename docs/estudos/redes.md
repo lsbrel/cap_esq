@@ -1,4 +1,5 @@
 
+
 Descrição Edital: arquiteturas, topologias, protocolos, TCP/IP, endereçamento IP, DNS, DHCP, redes locais e sem fio, roteadores, switches, cabeamento estruturado, configuração, administração, monitoramento e diagnóstico de falhas
 
 ----
@@ -19,6 +20,7 @@ Descrição Edital: arquiteturas, topologias, protocolos, TCP/IP, endereçamento
 - https://a3aengenharia.com.br/conteudo/artigos-tecnicos/bgp-o-que-e-asn-peering-criterios-projeto/
 - https://esr.rnp.br/administracao-e-projeto-de-redes/protocolo-ospf-2/
 - https://a3aengenharia.com.br/conteudo/artigos-tecnicos/trafego-de-rede-fluxos-carga-broadcast-multicast-capacidade/
+- https://a3aengenharia.com.br/conteudo/artigos-tecnicos/gerenciamento-de-redes-fcaps-snmp-configuracao-desempenho-seguranca/
 
 ---
 **Arquitetura de redes**
@@ -176,3 +178,30 @@ Broadcast enviam quadros para todos os dispositivos de camada 2.
 Multicast permite que um unico emissor envie dados para varios receptores, sem que para isso, seja feita uma cópia de varias conexões unicast.
 
 **Monitoramento de Rede**
+SNMP, FCAPs
+
+**Topologias de Rede: Barramento**
+Topologia que conecta os dispositivos de rede de forma linear, onde todos os dispositivos tinha uma "interligação". Um dos principais problemas desse tipo de rede era que todos recebiam os pacotes, porém somente o destinatario correto processa.
+
+**Topologias de Rede: Anel**
+Topologia onde cada no da rede se conecta a os dois nos subsequentes. Atualmente o termo topologia de anel remete a redundancia e não a topologia classica.
+
+**Topologia de Rede: Estrela**
+Topologia em formato de estrela. Ignorável, eu espero.
+
+**Topologia de rede: Malha**
+Podem ser completas ou parciais, sendo que as parciais são as mais comuns em ambientes reais. As completas conectam cada nó da rede a todos os outros, criando uma redundância alta. As parciais conectam somente as que comprovadamente tem ganho técnico na rede.
+
+**Cabo Coaxial**
+Conector central é quem passa as informações, em volta temos duas camadas de protetores contra interferências eletromagneticas.
+
+![[cabo_coaxial.png]]
+
+**Cabo de par trançado**
+Cabos que trançam pares de fios para melhorar questões de impermeabilidade contra as interferências eletromagnéticas. Como ser especificados com sua proteção + TP.
+U - Sem proteção
+F - Com proteção de folha metalizada
+S - Blindagem com malha metalica.
+Por exemplo temos, U/UTP e SF/FTP.
+
+**Cabeamento estruturado**
