@@ -1,14 +1,10 @@
-- [ ] **[Fundamentos de Tecnologia da Informação](./fundamentos_ti.md)**
-- [ ] **[Hardware](./hardware.md)**
-- [ ] **[Software](./software.md)**
+- [x] **[Fundamentos de Tecnologia da Informação](./fundamentos_ti.md)**
+- [x] **[Hardware](./hardware.md)**
+- [x] **[Software](./software.md)**
 - [ ] **[Redes de Computadores](./redes.md)**
 - [ ] **[Administração de sistemas e redes](./adm_redes.md)**
-- [ ] **[Segurança da Informação](./sec.md)**
-
-**[Backup e recuperação de dados](./backup.md)**
-
-Descrição Edital: tipos, políticas, rotinas, armazenamento, restauração, continuidade dos serviços e recuperação de desastres.
-
+- [x] **[Segurança da Informação](./sec.md)**
+- [ ] **[[backup|Backup e recuperação de dados]]**
 **[Gestão de infraestrutura e serviços de TI](./gestao_ti.md)**
 
 Descrição Edital: planejamento, implantação, manutenção, inventário de hardware e software, gestão de ativos, contratos de manutenção, garantias, documentação técnica e atendimento a usuários.

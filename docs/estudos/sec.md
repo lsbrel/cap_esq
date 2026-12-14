@@ -6,6 +6,7 @@ Descrição Edital: confidencialidade, integridade, disponibilidade, gestão de 
 - https://www.gov.br/lncc/pt-br/centrais-de-conteudo/campanhas-de-conscientizacao/gestao-de-seguranca-da-informacao/os-quatro-pilares-da-seguranca-da-informacao-2013-confidencialidade-disponibilidade-integridade-e-autenticidade
 - https://blog.infnet.com.br/seguranca_informacao/politica-de-seguranca-da-informacao-o-que-e/
 - https://www.fortinet.com/br/resources/cyberglossary/firewall
+- https://pt.wikipedia.org/wiki/Malware
 
 ---
 
@@ -26,3 +27,13 @@ De forma bem direta, o sistema precisa sempre estar em pé, os dados que foram f
 **Autenticidade**
 Basicamente aqui estamos falando de informações que sejam autenticas, ou seja, que sejam provenientes do sistema correto, do local correto, sem que exista alguma intervenção no meio do caminho que mude, altere ou ofusque os dados necessários.
 
+**Malware**
+É qualquer software de cunho malicioso, ou seja, que visa causa algum tipo de dano no computador, servidor ou sistema de tecnologia. Os malwares possuem varias classificações, como: Keylogger, Ransonware, Trojan e etc.
+
+**Firewall**
+Firewall são softwares ou hardwares que fazem o papel de ficar entre a rede interna e a internet. Assim sendo, podem bloquear tráfego pela rede, pelos mais variados motivos, seja por portas, por IP, Protocol e etc.
+
+Firewall de Aplicativo  também chamados de WAF, ao invés de proteger a rede toda como no caso dos firewalls, protege somente um determinado segmento pelo HTTP e HTTPS. A grande diferença técnica é que os WAF atuam na camada 7 dentro do modelo OSI enquanto o Firewall "tradicional" ou NW atua nas camadas mais baixas como 3 e 4, também seguindo o modelo OSI.
+
+**Antivirus**
+Softwares que visam eliminar as questões de segurança dentro do proprio dispositivo. Se diferem dos Firewalls devido o foco de cada um.
