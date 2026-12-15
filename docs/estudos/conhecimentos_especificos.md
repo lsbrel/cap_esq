@@ -4,17 +4,10 @@
 - [ ] **[Redes de Computadores](./redes.md)**
 - [ ] **[Administração de sistemas e redes](./adm_redes.md)**
 - [x] **[Segurança da Informação](./sec.md)**
-- [ ] **[[backup|Backup e recuperação de dados]]**
-**[Gestão de infraestrutura e serviços de TI](./gestao_ti.md)**
-
-Descrição Edital: planejamento, implantação, manutenção, inventário de hardware e software, gestão de ativos, contratos de manutenção, garantias, documentação técnica e atendimento a usuários.
-Noções de gerenciamento de serviços de TI e boas práticas de suporte técnico.
-
-**[Sistemas de Informação](./sistemas_info.md)**
-
-Descrição Edital: implantação, configuração, atualização, integração, testes e suporte a sistemas administrativos e legislativo
-
-**[Banco de dados](./database.md)**
+- [x] **[[backup|Backup e recuperação de dados]]**
+- [x] **[[gestao_ti|Gestão de infraestrutura e serviços de TI]]**
+- [ ] **[[sistemas_info|Sistemas de Informação]]**
+- [ ] [[banco_de_dados|Bando de Dados]]
 
 Descrição Edital: conceitos, modelos relacionais, consultas SQL, integridade, armazenamento e recuperação de informações
 

@@ -17,9 +17,9 @@ Ferramentas como os serviços prestados pela plataforma Jira, onde tickets são 
 ---
 
 **ITOM**
-[itom](src/estudos/itom)
+[[docs/estudos/itom|ITOM]]
 
 ---
 
 **ITSM**
-[itsm](src/estudos/itsm)
+[[docs/estudos/itsm|ITSM]]

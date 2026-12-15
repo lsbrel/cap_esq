@@ -38,3 +38,6 @@ São duas siglas que metrificam o quanto tempo e a quantidade de dados que podem
 RPO significa Recovery Point Objetive, é uma métrica que define o quanto de dados podem ser perdidos, dessa forma, calculamos em tempo o quanto pode ficar ser esse dado. Por exemplo se fizermos um backup todo final do dia, vamos ter um RPO de 1 dia, visto que caso algo aconteça durante determinado dia, vamos ter os dados a partir do dia anterior.
 
 RTO, Recovery Time Objetive, define quanto tempo o sistema pode ficar inativo, de forma que em horas/minutos podemos especular quanto tempo o sistema pode aceitar ser derrubado e voltar para não ter danos grandes na operação.
+
+**Politicas de Backup**
+As politicas de backup são um conjunto de regras estruturadas de como e porque devemos fazer backup dos dados de uma organização. 
