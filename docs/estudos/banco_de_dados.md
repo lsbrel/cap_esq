@@ -6,7 +6,32 @@ Descrição Edital: conceitos, modelos relacionais, consultas SQL, integridade, 
 - https://pt.wikipedia.org/wiki/Integridade_de_dados
 - https://www.ibm.com/br-pt/think/topics/data-retrieval
 - https://learnsql.com.br/blog/o-que-sao-ddl-dml-dql-e-dcl-em-sql/
+- https://lucid.co/pt/diagrama/entidade-relacionamento/tutorial
+- https://pt.wikipedia.org/wiki/Modelo_entidade_relacionamento
+- https://www.hashtagtreinamentos.com/o-que-sao-formas-normais-em-bancos-de-dados-sql
 	
 ---
 
 **Conceito de Banco de Dados**
+Banco de dados é qualquer forma e/ou local para se armazenar dados de determinado sentido.
+Para que seja possível acessar e organizar estes dados, precisamos pensar em um SGBD, Sistema Gerenciador de Banco de Dados, este sistemas servem para abstrair do usuário as questões técnicas de uma banco de dados, no sentido de saber como inserir, excluir ou mesmo como buscar esses dados internamente.
+
+Quando estamos falando sobre um projeto do zero de banco de dados, estamos falando de criar uma forma abstrata do tipo de Banco de Dados e SGBD para que se possa visualizar como se comporta e o que compõem o banco de dados. Uma das técnicas mais utilizadas para tal, é o ER, Entidade Relacionamento, que pode ser visualizada de forma gráfica pelo DER, Diagrama de Entidade e Relacionamento, sendo que essas "parte" engloba o que chamamos de modelo conceitual do banco de dados.
+
+**Modelo Relacional**
+Bandos de dados do moledo relacional, são aqueles que se baseiam, grosso modo, em tabelas e são construidos a partir de relações entre as mesmas. Foi o primeiro modelo descrito, no ano de 1970, sendo baseado inteiramente na logia de predicados e na teoria dos conjuntos.
+
+O modelo relacional se sustenta sobre dois conceitos, o de Entidade e o de Relação. Entidade é pode ser visto, apesar de não correto, como tabela. Nas entidades ficam todas as informações de determinado registro, ou tipo ou de alguma forma abstrata de referir-se a algo. A relação por sua vez, define como cada registro de entidade interage com outros registros de outras entidades.
+
+**Normalização**
+A normalização de dados em um banco de dados relacional é dado por meio das chamadas, regras formais. As regras formais são usadas para remover inconsistencias e redundancias em um banco de dados relacional.
+
+A 1FN, remove atributos multivalorados e compostos ,a 2FN remove dependencias parciais. A 3FN remove dependencias transitivas.
+
+Na 1FN eu crio uma tabela nova para campos que antes estavam multivalorados e crio novas colunas para campos compostos. Removo essas duas dependências.
+
+Na 2FN, primeiro a tabela precisa estar na regra formal 1, e após isso devem se verificar se existem chaves primarias compostas. Caso existam chaves primarias compostas, deve-se adicionar criar uma nova tabela para cada coluna que dependenda de somente 1 chave.
+
+Na 3FN, primeiro precisa estar na segunda regra formal, e após isso remover todas as dependencias transitivas que possam existir na tabela.
+
+**Entidade e Relacionamentos**
