@@ -35,3 +35,15 @@ Na 2FN, primeiro a tabela precisa estar na regra formal 1, e após isso devem se
 Na 3FN, primeiro precisa estar na segunda regra formal, e após isso remover todas as dependencias transitivas que possam existir na tabela.
 
 **Entidade e Relacionamentos**
+Entidades são os "substrantivos" dentro um modelo relacional, podemos referir a elas como ops itens que viram tabelas em nosso modelo físico. As entidades podem ser fortes quando se resolvem sozinhas, ou podem ser fracas, quando necessitam de outras entidades para terem sentido.  Relacionamentos são as relações entre entidades.
+
+**DDL, DML, DQL e DCL**
+Essas siglas se referem as sublinguas de um sistema SQL. Cada sigla representa um conjunto das sintaxes e possibilidades que uma linguagem SQL pode fazer.
+
+DQL, é Data Query Language, essa sublingua corresponde as buscas e consultas realizadas em um ambiente SQL. Corresponde ao SELECT em um banco de dados.
+
+DML, Data Manipulation Language, responsavél pelo quase-crud, ou seja, criação, remoção e alteração de dados no banco de dados, os comandos respectivos são: INSERT, UPDATE e DELETE.
+
+DDL, Data Definition Language, é a sublingua que faz as alterações estruturais em etidades/tabelas no banco de dados, ou seja, linguagem de definição de dados, os comandos são ALTER TABLE, CREATE TABLE e DROP TABLE.
+
+DCL, Data Control Language, sublingua que controla questões de acesso e permissionamento dentro de um banco de dados, os comandos são: DENY, REVOKE e GRANT.
