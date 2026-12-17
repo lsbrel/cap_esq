@@ -1,5 +1,7 @@
+---
+tags: []
+---
 # Concurso Prefeitura de Schroeder — Analista de Informática (FURB 2023)
-#concurso #ti #obsidian #simulado
 
 ## Língua Portuguesa (Questões 01 a 10)
 
@@ -161,7 +163,7 @@
 > **Gabarito: D**
 > `iptables -A OUTPUT -p tcp -d 157.240.12.35 -j DROP` adiciona regra na cadeia `OUTPUT` para descartar pacotes TCP destinados ao endereço informado (o alvo `BLOCK` não existe no `iptables`).
 
-### Q25 — Nuvem pública e nuvem privada #ti #cloud
+### Q25 — Nuvem pública e nuvem privada
 - [ ] (A)
 - [ ] (B)
 - [ ] (C)
