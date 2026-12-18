@@ -18,6 +18,8 @@ Product Backlog é a lista de todas as atividades a serem feitas, que possivelme
 
 Sprint Backlog, é a lista de tarefas e atividades que serão realizadas dentro da sprint.
 
+Os incrementos ou funcionalidades também são considerados os artefatos do scrum. Sendo eles entregues ao final de uma sprint.
+
 A metodologia Scrum também conta com as cerimonias que definem essa metodologia. Elas são: Daily, Sprint Planning, Sprint Review e Sprint Retrospective.
 
 A Daily é uma conversa diária que ocorre em questão de minutos para que os membros do Scrum team informem a situação atual das demandas que estão realizando. Sendo que nela podem ser apontadas roadblocks e dificuldades encontradas
@@ -27,3 +29,5 @@ A Sprint Planning, é onde, antes de se iniciar uma sprint, são definidas todas
 Sprint Review, conversa realizada no ultimo dia da sprint, para avaliar o que foi feito e entregue durante a sprint vigente. Nesta cerimônia também se avalia caso algo deva ser adicionado ou alterado no Product Backlog.
 
 Sprint Retrospective, nesta cerimônia os membros se encontrarm para discutir como foi a sprint, se as abordagens utilizadas funcionaram, se elas precisam ser alteradas e como prosseguir para as proxímas etapas.
+
+O Scrum é baseado em treis pilares: Transparência, inspeção e adaptação (TIA) .

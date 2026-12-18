@@ -149,8 +149,8 @@ IMAP TLS -> 993
 POP3  ->110
 POP3 TLS -> 995 
 
-
 **Subnetting**
+[[subnetting|Subnetting]]
 
 **Roteamento**
 Rotreamento é a capacidade/forma que a um rede tem e consegue encaminhar os pactoes e realizar a comunicação entre os dispositivos de uma rede. O roteamento pode acontecer de forma estática, porém em cenário grandes ou com muitas mudanças, se torna inviavel. Assim sendo, algoritmos e protocolos projetados para dinamicamente realizar e/ou conhecer caminhos para roteamento e encaminhamento de pacotes, se tornam necessários, como exemplo, temos: OSPF e BGP.
