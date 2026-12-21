@@ -1,8 +1,8 @@
 - [x] **[Fundamentos de Tecnologia da Informação](./fundamentos_ti.md)**
 - [x] **[Hardware](./hardware.md)**
 - [x] **[Software](./software.md)**
-- [ ] **[Redes de Computadores](./redes.md)**
-- [ ] **[Administração de sistemas e redes](./adm_redes.md)**
+- [x] **[Redes de Computadores](./redes.md)**
+- [x] **[Administração de sistemas e redes](./adm_redes.md)**
 - [x] **[Segurança da Informação](./sec.md)**
 - [x] **[[backup|Backup e recuperação de dados]]**
 - [x] **[[gestao_ti|Gestão de infraestrutura e serviços de TI]]**
@@ -18,4 +18,4 @@
 ---
 Fora do escopo do Edital (aparentemente)
 
-- [ ] [[scrum|Scrum]]
+- [x] [[scrum|Scrum]]
