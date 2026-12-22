@@ -19,6 +19,10 @@
 **Estudos provenientes de resolução de provas anteriores**
 
 - [x] [[scrum|Scrum]]
-- [ ] [[docs/estudos/etl|ETL]]
-- [ ] [[docs/estudos/olap|OLAP]]
-- [ ] [[docs/estudos/drill_down|Drill Down/Trough]]
+- [x] [[etl|ETL]]
+- [x] [[olap|OLAP]]
+- [x] [[drill_down|Drill Down/Trough]]
+- [x] [[ids|IDS]]
+- [x] [[smart_contracts|Smart Contracts]]
+- [ ] [[intel|P-Core, E-Core e Thread Director]]
+- [ ] 

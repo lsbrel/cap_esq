@@ -16,3 +16,9 @@ Slice recortar uma fatia do cubo
 Dice pegar dois ou mais valores das dimensões de forma a montar um sub-cubo dentro do cubo maior das dimensões.
 
 Pivot roda o cubo para mostrar de forma diferente as dimensões e variaveis.
+
+Drill Down Aumenta o detalhamento e diminui a granularidade
+
+Drill Up Diminui o detalhamento e aumenta a granularidade
+
+Drill Trhoug mudança de dimensões.
