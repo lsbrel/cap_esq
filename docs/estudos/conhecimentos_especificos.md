@@ -12,10 +12,13 @@
 - [x] **[[./gesta_documental_eletronica|Gestão documental eletrônica]]**
 - [x] **[[multimidia|Recursos Audiovisuais e Multimidia]]**
 - [x] **[[transmission|Transmissão e gravação de sessões e eventos]]**
-- [ ] **[[contratacao|Noções de contratação de soluções de Tecnologia da Informação na Administração Pública, conforme a Lei n.º 14.133/2021. Lei Geral de Proteção de Dados Pessoais (Lei n.º13.709/2018)]]**
-- [ ] **[[acesso_info|Lei de Acesso à Informação (Lei n.º 12.527/2011)]]**
+- [x] **[[contratacao|Noções de contratação de soluções de Tecnologia da Informação na Administração Pública, conforme a Lei n.º 14.133/2021. Lei Geral de Proteção de Dados Pessoais (Lei n.º13.709/2018)]]**
+- [x] **[[acesso_info|Lei de Acesso à Informação (Lei n.º 12.527/2011)]]**
 
 ---
-Fora do escopo do Edital (aparentemente)
+**Estudos provenientes de resolução de provas anteriores**
 
 - [x] [[scrum|Scrum]]
+- [ ] [[docs/estudos/etl|ETL]]
+- [ ] [[docs/estudos/olap|OLAP]]
+- [ ] [[docs/estudos/drill_down|Drill Down/Trough]]
