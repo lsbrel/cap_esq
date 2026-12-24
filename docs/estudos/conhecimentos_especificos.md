@@ -24,5 +24,5 @@
 - [x] [[drill_down|Drill Down/Trough]]
 - [x] [[ids|IDS]]
 - [x] [[smart_contracts|Smart Contracts]]
-- [ ] [[intel|P-Core, E-Core e Thread Director]]
-- [ ] 
+- [x] [[intel|P-Core, E-Core e Thread Director]]
+- [ ] [[kek_dek|KEK e DEK]]
