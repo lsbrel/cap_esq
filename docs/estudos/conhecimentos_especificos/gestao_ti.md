@@ -26,4 +26,4 @@ Service Level Agreement, diz sobre as métricas e objetivos sobre entregas e qua
 
  **Gerenciamento de serviços de TI - ITSM**
  Estamos falando dos processoe e diretrizes usadas para gerir serviços de software.
- [[docs/estudos/itsm|ITSM]]
+ [[itsm|ITSM]]
